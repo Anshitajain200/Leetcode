@@ -21,6 +21,7 @@
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Anshitajain200/Leetcode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/Anshitajain200/Leetcode/tree/master/0086-partition-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Anshitajain200/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [0969-pancake-sorting](https://github.com/Anshitajain200/Leetcode/tree/master/0969-pancake-sorting) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Anshitajain200/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
@@ -38,6 +39,7 @@
 ## Array
 |  |
 | ------- |
+| [0969-pancake-sorting](https://github.com/Anshitajain200/Leetcode/tree/master/0969-pancake-sorting) |
 | [1004-max-consecutive-ones-iii](https://github.com/Anshitajain200/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Search
 |  |
@@ -51,4 +53,12 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Anshitajain200/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Greedy
+|  |
+| ------- |
+| [0969-pancake-sorting](https://github.com/Anshitajain200/Leetcode/tree/master/0969-pancake-sorting) |
+## Sorting
+|  |
+| ------- |
+| [0969-pancake-sorting](https://github.com/Anshitajain200/Leetcode/tree/master/0969-pancake-sorting) |
 <!---LeetCode Topics End-->
